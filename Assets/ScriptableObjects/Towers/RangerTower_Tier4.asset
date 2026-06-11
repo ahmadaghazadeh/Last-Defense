@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27ffa1e42226c954b9c27116ff89db24, type: 3}
+  m_Name: RangerTower_Tier4
+  m_EditorClassIdentifier: Assembly-CSharp::LastDefense.TowerDefense.TowerData
+  towerId: RangerTower
+  displayName: Ranger Tower
+  role: Single Target DPS
+  attackType: Arrow
+  tier: 4
+  tierName: Legendary
+  damage: 36
+  range: 8.85
+  fireRate: 1.55
+  cost: 392
+  upgradeLevels:
+  - {fileID: 11400000, guid: cfea85efa6b81cd4a9908c0c4508dfe5, type: 2}
+  - {fileID: 11400000, guid: 136fe12bbe8f319469611d2124761999, type: 2}
+  - {fileID: 11400000, guid: ea1ae1e0df4daff40a5cf1678ada7621, type: 2}
+  - {fileID: 11400000, guid: b3cb456bb8b0bbe49b3f3502a5c5515f, type: 2}
+  ability: {fileID: 11400000, guid: f6ae830ca0c1c37499f4f75baf03cf78, type: 2}
+  towerPrefab: {fileID: 5169062881636041777, guid: aa1392f535d61304e9cc9c7130e0a436, type: 3}
+  projectilePrefab: {fileID: 7015662898608183708, guid: e84b45de66b861d4ba1fa739040080ba, type: 3}
+  baseSprite: {fileID: 21300000, guid: aa4c95f525a516c4aab8823c28d347c9, type: 3}
+  turretSprite: {fileID: 21300000, guid: 7f778bb31e05340459dd42cb89902f6e, type: 3}

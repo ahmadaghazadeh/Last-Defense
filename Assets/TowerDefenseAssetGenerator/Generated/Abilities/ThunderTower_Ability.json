@@ -1,0 +1,10 @@
+{
+    "towerId": "ThunderTower",
+    "abilityName": "Storm Chain",
+    "cooldown": 24.0,
+    "radius": 3.5200002193450929,
+    "damage": 44.0,
+    "description": "lightning jumps between enemies in bright chain forks",
+    "effect": "lightning jumps between enemies in bright chain forks",
+    "implementationType": "LastDefense.TowerDefense.Abilities.StormChainAbility, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+}

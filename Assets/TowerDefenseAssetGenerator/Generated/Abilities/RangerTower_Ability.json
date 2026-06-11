@@ -1,0 +1,10 @@
+{
+    "towerId": "RangerTower",
+    "abilityName": "Rain of Arrows",
+    "cooldown": 24.0,
+    "radius": 4.125,
+    "damage": 36.0,
+    "description": "hundreds of glowing arrows descending in staggered volleys",
+    "effect": "hundreds of glowing arrows descending in staggered volleys",
+    "implementationType": "LastDefense.TowerDefense.Abilities.RainOfArrowsAbility, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+}

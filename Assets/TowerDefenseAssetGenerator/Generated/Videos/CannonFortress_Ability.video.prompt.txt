@@ -1,0 +1,27 @@
+﻿{
+    "assetType":  "ability_showcase_video_prompt",
+    "tower":  "Cannon Fortress",
+    "durationSeconds":  4,
+    "prompt":  "A fantasy forest tower defense battlefield matching the uploaded reference map: winding tan path, green forest, cliffs, rivers, wooden bridges, circular stone build pads, medieval stone architecture, blue magical accents. The Cannon Fortress activates Earthshaker Blast. Show enemies moving along the path, the tower aiming from a top-down slight-isometric fixed gameplay camera, then expanding circular shockwave cracking the road edge. Bright readable magical particles, premium hand-painted Kingdom Rush inspired mobile game style, 4-second cinematic gameplay preview.",
+    "styleGuide":  [
+                       "Fantasy forest kingdom",
+                       "Stylized hand-painted environment",
+                       "Kingdom Rush inspired",
+                       "Top-down perspective",
+                       "Slight isometric angle",
+                       "Clean readable silhouettes",
+                       "Vibrant colors",
+                       "Green forest palette",
+                       "Stone and wood materials",
+                       "High readability for gameplay",
+                       "Cartoon realism",
+                       "Mobile game friendly",
+                       "Unity compatible",
+                       "Consistent scale",
+                       "Magical fantasy atmosphere",
+                       "Detailed but optimized",
+                       "Game-ready asset",
+                       "Transparent background when generating towers",
+                       "Separate base and turret whenever possible"
+                   ]
+}

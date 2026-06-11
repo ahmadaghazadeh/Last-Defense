@@ -1,0 +1,38 @@
+﻿{
+    "tower":  "Ranger Tower",
+    "upgradeRule":  "Level 1 base, Level 2 +25% power, Level 3 +50% power, Level 4 +100% power",
+    "levels":  [
+                   {
+                       "level":  1,
+                       "powerMultiplier":  1,
+                       "visualChanges":  "wooden watch platform with blue cloth pennant",
+                       "projectileChanges":  "leaf-green fletched magic arrow",
+                       "effectChanges":  "brief golden impact sparks and leaf motes",
+                       "abilityImprovement":  "Rain of Arrows gains tier 1 intensity: hundreds of glowing arrows descending in staggered volleys"
+                   },
+                   {
+                       "level":  2,
+                       "powerMultiplier":  1.25,
+                       "visualChanges":  "reinforced timber ranger post with carved railings",
+                       "projectileChanges":  "leaf-green fletched magic arrow, tier 2 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "brief golden impact sparks and leaf motes, larger readable impact and tier 2 accent particles",
+                       "abilityImprovement":  "Rain of Arrows gains tier 2 intensity: hundreds of glowing arrows descending in staggered volleys"
+                   },
+                   {
+                       "level":  3,
+                       "powerMultiplier":  1.5,
+                       "visualChanges":  "stone-and-wood lookout with brass arrow racks",
+                       "projectileChanges":  "leaf-green fletched magic arrow, tier 3 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "brief golden impact sparks and leaf motes, larger readable impact and tier 3 accent particles",
+                       "abilityImprovement":  "Rain of Arrows gains tier 3 intensity: hundreds of glowing arrows descending in staggered volleys"
+                   },
+                   {
+                       "level":  4,
+                       "powerMultiplier":  2,
+                       "visualChanges":  "tall emerald-roofed ranger keep with enchanted bow turret",
+                       "projectileChanges":  "leaf-green fletched magic arrow, tier 4 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "brief golden impact sparks and leaf motes, larger readable impact and tier 4 accent particles",
+                       "abilityImprovement":  "Rain of Arrows gains tier 4 intensity: hundreds of glowing arrows descending in staggered volleys"
+                   }
+               ]
+}

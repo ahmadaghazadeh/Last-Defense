@@ -1,0 +1,37 @@
+﻿{
+    "assetType":  "tower_vfx_prompts",
+    "tower":  "Arcane Tower",
+    "styleGuide":  [
+                       "Fantasy forest kingdom",
+                       "Stylized hand-painted environment",
+                       "Kingdom Rush inspired",
+                       "Top-down perspective",
+                       "Slight isometric angle",
+                       "Clean readable silhouettes",
+                       "Vibrant colors",
+                       "Green forest palette",
+                       "Stone and wood materials",
+                       "High readability for gameplay",
+                       "Cartoon realism",
+                       "Mobile game friendly",
+                       "Unity compatible",
+                       "Consistent scale",
+                       "Magical fantasy atmosphere",
+                       "Detailed but optimized",
+                       "Game-ready asset",
+                       "Transparent background when generating towers",
+                       "Separate base and turret whenever possible"
+                   ],
+    "projectile":  {
+                       "prompt":  "Use the supplied fantasy forest tower defense map as the master visual reference: winding tan dirt roads, circular stone build pads, bright green grass, pine forest borders, cliffs, rivers, waterfalls, wooden bridges, blue magical portal, medieval stone gate, blue banners, soft daylight, premium hand-painted mobile game art. Match its top-down slight-isometric camera, scale, color palette, readable silhouettes, stone/wood material language, and magical kingdom atmosphere. Generate the Arcane Tower projectile VFX: violet-blue arcane bolt with rune trail, readable at mobile scale, top-down gameplay, transparent background or flipbook sheet, Unity compatible."
+                   },
+    "hitEffect":  {
+                      "prompt":  "Use the supplied fantasy forest tower defense map as the master visual reference: winding tan dirt roads, circular stone build pads, bright green grass, pine forest borders, cliffs, rivers, waterfalls, wooden bridges, blue magical portal, medieval stone gate, blue banners, soft daylight, premium hand-painted mobile game art. Match its top-down slight-isometric camera, scale, color palette, readable silhouettes, stone/wood material language, and magical kingdom atmosphere. Generate the Arcane Tower hit VFX: small starburst of blue-violet magic, compact, readable, matching forest road and stone pad colors, Unity compatible flipbook."
+                  },
+    "upgradeEffect":  {
+                          "prompt":  "Use the supplied fantasy forest tower defense map as the master visual reference: winding tan dirt roads, circular stone build pads, bright green grass, pine forest borders, cliffs, rivers, waterfalls, wooden bridges, blue magical portal, medieval stone gate, blue banners, soft daylight, premium hand-painted mobile game art. Match its top-down slight-isometric camera, scale, color palette, readable silhouettes, stone/wood material language, and magical kingdom atmosphere. Generate the Arcane Tower upgrade VFX: floating runes orbiting upward, magical but not screen-filling, clear center on circular stone build pad."
+                      },
+    "abilityEffect":  {
+                          "prompt":  "Use the supplied fantasy forest tower defense map as the master visual reference: winding tan dirt roads, circular stone build pads, bright green grass, pine forest borders, cliffs, rivers, waterfalls, wooden bridges, blue magical portal, medieval stone gate, blue banners, soft daylight, premium hand-painted mobile game art. Match its top-down slight-isometric camera, scale, color palette, readable silhouettes, stone/wood material language, and magical kingdom atmosphere. Generate the Arcane Tower ability VFX: rotating magic projectiles striking multiple enemies, top-down tower defense readability, stylized hand-painted particles, Unity compatible."
+                      }
+}

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00261b66aeec55440b56b5468a14a625, type: 3}
+  m_Name: CannonFortress_Upgrade_Tier1
+  m_EditorClassIdentifier: Assembly-CSharp::LastDefense.TowerDefense.UpgradeData
+  towerId: CannonFortress
+  upgradeLevel: 1
+  upgradeName: Packed Powder
+  damageIncrease: 0
+  rangeIncrease: 0
+  fireRateIncrease: 0
+  powerMultiplier: 1
+  visualUpgradeReference: {fileID: 11400000, guid: 0189574c6a5472f499fad631c63c6303, type: 2}
+  upgradeVfxPrefab: {fileID: 1155278631279216036, guid: b0822011d3fe80c499aac45dea90286e, type: 3}
+  visualDescription: low timber cannon nest on stone pad

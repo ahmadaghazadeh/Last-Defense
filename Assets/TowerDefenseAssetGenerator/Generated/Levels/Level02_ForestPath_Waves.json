@@ -1,0 +1,59 @@
+{
+    "levelId": "Level02",
+    "waves": [
+        {
+            "waveNumber": 1,
+            "enemyCount": 8,
+            "spawnInterval": 0.8,
+            "enemyHealth": 45,
+            "enemySpeed": 1.3,
+            "enemyType": "normal",
+            "killBounty": 11
+        },
+        {
+            "waveNumber": 2,
+            "enemyCount": 10,
+            "spawnInterval": 0.72,
+            "enemyHealth": 60,
+            "enemySpeed": 1.45,
+            "enemyType": "normal",
+            "killBounty": 15
+        },
+        {
+            "waveNumber": 3,
+            "enemyCount": 12,
+            "spawnInterval": 0.64,
+            "enemyHealth": 78,
+            "enemySpeed": 1.6,
+            "enemyType": "normal",
+            "killBounty": 20
+        },
+        {
+            "waveNumber": 4,
+            "enemyCount": 14,
+            "spawnInterval": 0.56,
+            "enemyHealth": 96,
+            "enemySpeed": 1.75,
+            "enemyType": "normal",
+            "killBounty": 24
+        },
+        {
+            "waveNumber": 5,
+            "enemyCount": 16,
+            "spawnInterval": 0.48,
+            "enemyHealth": 115,
+            "enemySpeed": 1.9,
+            "enemyType": "normal",
+            "killBounty": 29
+        },
+        {
+            "waveNumber": 6,
+            "enemyCount": 1,
+            "spawnInterval": 0,
+            "enemyHealth": 750,
+            "enemySpeed": 0.75,
+            "enemyType": "boss",
+            "killBounty": 150
+        }
+    ]
+}

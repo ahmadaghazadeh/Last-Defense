@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00261b66aeec55440b56b5468a14a625, type: 3}
+  m_Name: FrostTower_Upgrade_Tier2
+  m_EditorClassIdentifier: Assembly-CSharp::LastDefense.TowerDefense.UpgradeData
+  towerId: FrostTower
+  upgradeLevel: 2
+  upgradeName: Glacier Lens
+  damageIncrease: 3.5
+  rangeIncrease: 0.37000036
+  fireRateIncrease: 0.060000002
+  powerMultiplier: 1.25
+  visualUpgradeReference: {fileID: 11400000, guid: 84c5178f380a7634fa04169031d39e11, type: 2}
+  upgradeVfxPrefab: {fileID: 605497236931249787, guid: cab692a7b514aec42bcedc85d3e93050, type: 3}
+  visualDescription: snow-capped turret with blue frost lens

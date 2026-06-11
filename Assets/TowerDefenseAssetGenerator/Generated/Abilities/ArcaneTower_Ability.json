@@ -1,0 +1,10 @@
+{
+    "towerId": "ArcaneTower",
+    "abilityName": "Arcane Storm",
+    "cooldown": 24.0,
+    "radius": 3.684999942779541,
+    "damage": 48.0,
+    "description": "rotating magic projectiles striking multiple enemies",
+    "effect": "rotating magic projectiles striking multiple enemies",
+    "implementationType": "LastDefense.TowerDefense.Abilities.ArcaneStormAbility, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+}

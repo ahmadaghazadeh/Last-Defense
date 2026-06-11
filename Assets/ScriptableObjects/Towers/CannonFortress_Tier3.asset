@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27ffa1e42226c954b9c27116ff89db24, type: 3}
+  m_Name: CannonFortress_Tier3
+  m_EditorClassIdentifier: Assembly-CSharp::LastDefense.TowerDefense.TowerData
+  towerId: CannonFortress
+  displayName: Cannon Fortress
+  role: Area Damage
+  attackType: Explosive Cannonball
+  tier: 3
+  tierName: Elite
+  damage: 54
+  range: 6.5
+  fireRate: 0.64
+  cost: 368
+  upgradeLevels:
+  - {fileID: 11400000, guid: 256d88921085e1c43bba45d9fe9ed2f0, type: 2}
+  - {fileID: 11400000, guid: 51576aac2cb0f9249864225071913391, type: 2}
+  - {fileID: 11400000, guid: f0bccf4b27ab6b145a0a189886357af1, type: 2}
+  - {fileID: 11400000, guid: 66963948ec8132449a3be4e14953a0bf, type: 2}
+  ability: {fileID: 11400000, guid: ac148af0dd06905439801e989d51e0be, type: 2}
+  towerPrefab: {fileID: 8642575547730220397, guid: bee831f5f6551924b9da9233a4b54a1d, type: 3}
+  projectilePrefab: {fileID: 6715123138683903808, guid: 85e569ee2367a3c40b0f9eaba7dd666a, type: 3}
+  baseSprite: {fileID: 21300000, guid: 51223f74583564f459cc6dbef9a719ad, type: 3}
+  turretSprite: {fileID: 21300000, guid: 5583b366a6b66104597efd6972cd0b44, type: 3}

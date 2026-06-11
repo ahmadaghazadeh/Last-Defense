@@ -1,0 +1,91 @@
+﻿{
+    "assetType":  "unity_prefab_definition",
+    "prefabName":  "ThunderTower_Tier4",
+    "towerName":  "Thunder Tower",
+    "tier":  4,
+    "tierName":  "Legendary",
+    "sourcePrompt":  "Assets/Generated/TowerDefenseAssetGenerator/Prompts/ThunderTower_Tier4.prompt.txt",
+    "components":  {
+                       "baseObject":  {
+                                          "name":  "ThunderTower_Tier4_Base",
+                                          "type":  "SpriteRenderer",
+                                          "sortingLayer":  "Towers",
+                                          "pivot":  "center_on_build_pad",
+                                          "collider":  "CircleCollider2D",
+                                          "radius":  0.72
+                                      },
+                       "rotatingTurret":  {
+                                              "name":  "ThunderTower_Tier4_Turret",
+                                              "type":  "Transform",
+                                              "rotatesTowardTarget":  true,
+                                              "rotationAxis":  "Z",
+                                              "childOf":  "baseObject"
+                                          },
+                       "attackPoint":  {
+                                           "name":  "AttackPoint",
+                                           "localPosition":  [
+                                                                 0,
+                                                                 0.38,
+                                                                 0
+                                                             ],
+                                           "purpose":  "aim origin"
+                                       },
+                       "projectileSpawnPoint":  {
+                                                    "name":  "ProjectileSpawnPoint",
+                                                    "localPosition":  [
+                                                                          0,
+                                                                          0.58,
+                                                                          0
+                                                                      ],
+                                                    "projectile":  "blue-white lightning bolt"
+                                                },
+                       "towerStatsComponent":  {
+                                                   "type":  "TowerStatsComponent",
+                                                   "role":  "Chain Damage",
+                                                   "attackType":  "Lightning Bolt",
+                                                   "damage":  44,
+                                                   "range":  7.55,
+                                                   "attackSpeed":  0.87
+                                               },
+                       "upgradeComponent":  {
+                                                "type":  "TowerUpgradeComponent",
+                                                "level":  4,
+                                                "maxLevel":  4,
+                                                "nextUpgrade":  null,
+                                                "upgradePath":  "Skybreaker Obelisk"
+                                            },
+                       "abilityComponent":  {
+                                                "type":  "TowerAbilityComponent",
+                                                "ability":  "Storm Chain",
+                                                "cooldown":  16.5,
+                                                "effect":  "lightning jumps between enemies in bright chain forks"
+                                            }
+                   },
+    "assetSlots":  {
+                       "baseSprite":  "Assets/Art/Towers/ThunderTower/Tier4/base.png",
+                       "turretSprite":  "Assets/Art/Towers/ThunderTower/Tier4/turret.png",
+                       "projectilePrefab":  "Assets/Prefabs/Projectiles/ThunderTower_Projectile.prefab",
+                       "vfxDefinition":  "Assets/Generated/TowerDefenseAssetGenerator/VFX/ThunderTower_VFX.json"
+                   },
+    "styleGuide":  [
+                       "Fantasy forest kingdom",
+                       "Stylized hand-painted environment",
+                       "Kingdom Rush inspired",
+                       "Top-down perspective",
+                       "Slight isometric angle",
+                       "Clean readable silhouettes",
+                       "Vibrant colors",
+                       "Green forest palette",
+                       "Stone and wood materials",
+                       "High readability for gameplay",
+                       "Cartoon realism",
+                       "Mobile game friendly",
+                       "Unity compatible",
+                       "Consistent scale",
+                       "Magical fantasy atmosphere",
+                       "Detailed but optimized",
+                       "Game-ready asset",
+                       "Transparent background when generating towers",
+                       "Separate base and turret whenever possible"
+                   ]
+}

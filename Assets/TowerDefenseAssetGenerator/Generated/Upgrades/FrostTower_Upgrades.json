@@ -1,0 +1,38 @@
+﻿{
+    "tower":  "Frost Tower",
+    "upgradeRule":  "Level 1 base, Level 2 +25% power, Level 3 +50% power, Level 4 +100% power",
+    "levels":  [
+                   {
+                       "level":  1,
+                       "powerMultiplier":  1,
+                       "visualChanges":  "icy stone base with small crystal nozzle",
+                       "projectileChanges":  "pale cyan ice shard with snowy trail",
+                       "effectChanges":  "frost burst and frozen ground decal",
+                       "abilityImprovement":  "Frozen Domain gains tier 1 intensity: large circular frozen domain locking enemies in ice"
+                   },
+                   {
+                       "level":  2,
+                       "powerMultiplier":  1.25,
+                       "visualChanges":  "snow-capped turret with blue frost lens",
+                       "projectileChanges":  "pale cyan ice shard with snowy trail, tier 2 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "frost burst and frozen ground decal, larger readable impact and tier 2 accent particles",
+                       "abilityImprovement":  "Frozen Domain gains tier 2 intensity: large circular frozen domain locking enemies in ice"
+                   },
+                   {
+                       "level":  3,
+                       "powerMultiplier":  1.5,
+                       "visualChanges":  "crystal frost tower with icicle buttresses",
+                       "projectileChanges":  "pale cyan ice shard with snowy trail, tier 3 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "frost burst and frozen ground decal, larger readable impact and tier 3 accent particles",
+                       "abilityImprovement":  "Frozen Domain gains tier 3 intensity: large circular frozen domain locking enemies in ice"
+                   },
+                   {
+                       "level":  4,
+                       "powerMultiplier":  2,
+                       "visualChanges":  "legendary glacier shrine with radiant frozen core",
+                       "projectileChanges":  "pale cyan ice shard with snowy trail, tier 4 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "frost burst and frozen ground decal, larger readable impact and tier 4 accent particles",
+                       "abilityImprovement":  "Frozen Domain gains tier 4 intensity: large circular frozen domain locking enemies in ice"
+                   }
+               ]
+}

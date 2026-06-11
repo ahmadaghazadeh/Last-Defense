@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c699e43c277e9a4389dbe99f0a99672, type: 3}
+  m_Name: RangerTower_VideoReference
+  m_EditorClassIdentifier: Assembly-CSharp::LastDefense.TowerDefense.VideoReferenceData
+  towerId: RangerTower
+  promptFile: Assets/TowerDefenseAssetGenerator/Generated/Videos/RangerTower_Ability.video.prompt.txt
+  videoClip: {fileID: 0}
+  prompt: "{\r\n    \"assetType\":  \"ability_showcase_video_prompt\",\r\n    \"tower\": 
+    \"Ranger Tower\",\r\n    \"durationSeconds\":  4,\r\n    \"prompt\":  \"A fantasy
+    forest tower defense battlefield matching the uploaded reference map: winding
+    tan path, green forest, cliffs, rivers, wooden bridges, circular stone build
+    pads, medieval stone architecture, blue magical accents. The Ranger Tower activates
+    Rain of Arrows. Show enemies moving along the path, the tower aiming from a top-down
+    slight-isometric fixed gameplay camera, then hundreds of glowing arrows descending
+    in staggered volleys. Bright readable magical particles, premium hand-painted
+    Kingdom Rush inspired mobile game style, 4-second cinematic gameplay preview.\",\r\n   
+    \"styleGuide\":  [\r\n                       \"Fantasy forest kingdom\",\r\n                      
+    \"Stylized hand-painted environment\",\r\n                       \"Kingdom Rush
+    inspired\",\r\n                       \"Top-down perspective\",\r\n                      
+    \"Slight isometric angle\",\r\n                       \"Clean readable silhouettes\",\r\n                      
+    \"Vibrant colors\",\r\n                       \"Green forest palette\",\r\n                      
+    \"Stone and wood materials\",\r\n                       \"High readability for
+    gameplay\",\r\n                       \"Cartoon realism\",\r\n                      
+    \"Mobile game friendly\",\r\n                       \"Unity compatible\",\r\n                      
+    \"Consistent scale\",\r\n                       \"Magical fantasy atmosphere\",\r\n                      
+    \"Detailed but optimized\",\r\n                       \"Game-ready asset\",\r\n                      
+    \"Transparent background when generating towers\",\r\n                      
+    \"Separate base and turret whenever possible\"\r\n                   ]\r\n}\r\n"

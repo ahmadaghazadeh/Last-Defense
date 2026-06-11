@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c191682c07653b94f8a0330c5bd4c09c, type: 3}
+  m_Name: InfernoTower_VfxDefinition
+  m_EditorClassIdentifier: Assembly-CSharp::LastDefense.TowerDefense.VfxDefinitionData
+  towerId: InfernoTower
+  projectileVfxPrefab: {fileID: 2001677669736266436, guid: 6b2899d602d6bcc47b90a34ac23b894e, type: 3}
+  impactVfxPrefab: {fileID: 5144996867771699522, guid: f152c1c7f725d634d81b45c32f6ba190, type: 3}
+  abilityVfxPrefab: {fileID: 6340737606249277507, guid: a5c154affb0d17c47a112c9afc6d9242, type: 3}
+  upgradeVfxPrefab: {fileID: 675283810377291552, guid: 67dcf5a332ab80e4da061bf27bcd8995, type: 3}

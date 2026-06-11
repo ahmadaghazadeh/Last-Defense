@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00261b66aeec55440b56b5468a14a625, type: 3}
+  m_Name: RangerTower_Upgrade_Tier3
+  m_EditorClassIdentifier: Assembly-CSharp::LastDefense.TowerDefense.UpgradeData
+  towerId: RangerTower
+  upgradeLevel: 3
+  upgradeName: Sky Volley
+  damageIncrease: 9
+  rangeIncrease: 0.8999996
+  fireRateIncrease: 0.20000005
+  powerMultiplier: 1.5
+  visualUpgradeReference: {fileID: 11400000, guid: 4d8af15bad22ebf45a77764261796abd, type: 2}
+  upgradeVfxPrefab: {fileID: 8907731607168031864, guid: 3ff0649316d189744964922e8bfb551f, type: 3}
+  visualDescription: stone-and-wood lookout with brass arrow racks

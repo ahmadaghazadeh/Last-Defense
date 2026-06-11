@@ -1,0 +1,38 @@
+﻿{
+    "tower":  "Inferno Tower",
+    "upgradeRule":  "Level 1 base, Level 2 +25% power, Level 3 +50% power, Level 4 +100% power",
+    "levels":  [
+                   {
+                       "level":  1,
+                       "powerMultiplier":  1,
+                       "visualChanges":  "charred stone brazier turret",
+                       "projectileChanges":  "continuous orange-red fire beam with heat shimmer",
+                       "effectChanges":  "burning scorch spot and ember spray",
+                       "abilityImprovement":  "Meteor Rain gains tier 1 intensity: multiple meteors striking the battlefield with smoky craters"
+                   },
+                   {
+                       "level":  2,
+                       "powerMultiplier":  1.25,
+                       "visualChanges":  "iron-banded fire tower with glowing coals",
+                       "projectileChanges":  "continuous orange-red fire beam with heat shimmer, tier 2 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "burning scorch spot and ember spray, larger readable impact and tier 2 accent particles",
+                       "abilityImprovement":  "Meteor Rain gains tier 2 intensity: multiple meteors striking the battlefield with smoky craters"
+                   },
+                   {
+                       "level":  3,
+                       "powerMultiplier":  1.5,
+                       "visualChanges":  "molten furnace turret with dragon-head emitter",
+                       "projectileChanges":  "continuous orange-red fire beam with heat shimmer, tier 3 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "burning scorch spot and ember spray, larger readable impact and tier 3 accent particles",
+                       "abilityImprovement":  "Meteor Rain gains tier 3 intensity: multiple meteors striking the battlefield with smoky craters"
+                   },
+                   {
+                       "level":  4,
+                       "powerMultiplier":  2,
+                       "visualChanges":  "legendary gold-and-obsidian inferno spire",
+                       "projectileChanges":  "continuous orange-red fire beam with heat shimmer, tier 4 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "burning scorch spot and ember spray, larger readable impact and tier 4 accent particles",
+                       "abilityImprovement":  "Meteor Rain gains tier 4 intensity: multiple meteors striking the battlefield with smoky craters"
+                   }
+               ]
+}

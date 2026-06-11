@@ -1,0 +1,10 @@
+{
+    "towerId": "FrostTower",
+    "abilityName": "Frozen Domain",
+    "cooldown": 24.0,
+    "radius": 3.4100000858306886,
+    "damage": 28.0,
+    "description": "large circular frozen domain locking enemies in ice",
+    "effect": "large circular frozen domain locking enemies in ice",
+    "implementationType": "LastDefense.TowerDefense.Abilities.FrozenDomainAbility, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+}

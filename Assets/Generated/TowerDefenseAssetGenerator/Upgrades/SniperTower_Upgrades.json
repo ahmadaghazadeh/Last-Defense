@@ -1,0 +1,38 @@
+﻿{
+    "tower":  "Sniper Tower",
+    "upgradeRule":  "Level 1 base, Level 2 +25% power, Level 3 +50% power, Level 4 +100% power",
+    "levels":  [
+                   {
+                       "level":  1,
+                       "powerMultiplier":  1,
+                       "visualChanges":  "narrow wooden archer blind with longbow mount",
+                       "projectileChanges":  "thin golden precision tracer",
+                       "effectChanges":  "sharp star impact and brief target marker",
+                       "abilityImprovement":  "Deadeye Mode gains tier 1 intensity: massive critical strike against elite enemies with a focused golden beam"
+                   },
+                   {
+                       "level":  2,
+                       "powerMultiplier":  1.25,
+                       "visualChanges":  "tall stone watchtower with scope banner",
+                       "projectileChanges":  "thin golden precision tracer, tier 2 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "sharp star impact and brief target marker, larger readable impact and tier 2 accent particles",
+                       "abilityImprovement":  "Deadeye Mode gains tier 2 intensity: massive critical strike against elite enemies with a focused golden beam"
+                   },
+                   {
+                       "level":  3,
+                       "powerMultiplier":  1.5,
+                       "visualChanges":  "elite blue-roofed sniper post with brass sight",
+                       "projectileChanges":  "thin golden precision tracer, tier 3 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "sharp star impact and brief target marker, larger readable impact and tier 3 accent particles",
+                       "abilityImprovement":  "Deadeye Mode gains tier 3 intensity: massive critical strike against elite enemies with a focused golden beam"
+                   },
+                   {
+                       "level":  4,
+                       "powerMultiplier":  2,
+                       "visualChanges":  "legendary royal marksman tower with glowing eagle lens",
+                       "projectileChanges":  "thin golden precision tracer, tier 4 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "sharp star impact and brief target marker, larger readable impact and tier 4 accent particles",
+                       "abilityImprovement":  "Deadeye Mode gains tier 4 intensity: massive critical strike against elite enemies with a focused golden beam"
+                   }
+               ]
+}

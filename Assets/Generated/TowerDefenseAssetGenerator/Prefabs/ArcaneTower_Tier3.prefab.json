@@ -1,0 +1,91 @@
+﻿{
+    "assetType":  "unity_prefab_definition",
+    "prefabName":  "ArcaneTower_Tier3",
+    "towerName":  "Arcane Tower",
+    "tier":  3,
+    "tierName":  "Elite",
+    "sourcePrompt":  "Assets/Generated/TowerDefenseAssetGenerator/Prompts/ArcaneTower_Tier3.prompt.txt",
+    "components":  {
+                       "baseObject":  {
+                                          "name":  "ArcaneTower_Tier3_Base",
+                                          "type":  "SpriteRenderer",
+                                          "sortingLayer":  "Towers",
+                                          "pivot":  "center_on_build_pad",
+                                          "collider":  "CircleCollider2D",
+                                          "radius":  0.72
+                                      },
+                       "rotatingTurret":  {
+                                              "name":  "ArcaneTower_Tier3_Turret",
+                                              "type":  "Transform",
+                                              "rotatesTowardTarget":  true,
+                                              "rotationAxis":  "Z",
+                                              "childOf":  "baseObject"
+                                          },
+                       "attackPoint":  {
+                                           "name":  "AttackPoint",
+                                           "localPosition":  [
+                                                                 0,
+                                                                 0.38,
+                                                                 0
+                                                             ],
+                                           "purpose":  "aim origin"
+                                       },
+                       "projectileSpawnPoint":  {
+                                                    "name":  "ProjectileSpawnPoint",
+                                                    "localPosition":  [
+                                                                          0,
+                                                                          0.58,
+                                                                          0
+                                                                      ],
+                                                    "projectile":  "violet-blue arcane bolt with rune trail"
+                                                },
+                       "towerStatsComponent":  {
+                                                   "type":  "TowerStatsComponent",
+                                                   "role":  "Magic DPS",
+                                                   "attackType":  "Arcane Bolt",
+                                                   "damage":  36,
+                                                   "range":  7.5,
+                                                   "attackSpeed":  1.1
+                                               },
+                       "upgradeComponent":  {
+                                                "type":  "TowerUpgradeComponent",
+                                                "level":  3,
+                                                "maxLevel":  4,
+                                                "nextUpgrade":  "ArcaneTower_Tier4",
+                                                "upgradePath":  "Spiral Matrix"
+                                            },
+                       "abilityComponent":  {
+                                                "type":  "TowerAbilityComponent",
+                                                "ability":  "Arcane Storm",
+                                                "cooldown":  19,
+                                                "effect":  "rotating magic projectiles striking multiple enemies"
+                                            }
+                   },
+    "assetSlots":  {
+                       "baseSprite":  "Assets/Art/Towers/ArcaneTower/Tier3/base.png",
+                       "turretSprite":  "Assets/Art/Towers/ArcaneTower/Tier3/turret.png",
+                       "projectilePrefab":  "Assets/Prefabs/Projectiles/ArcaneTower_Projectile.prefab",
+                       "vfxDefinition":  "Assets/Generated/TowerDefenseAssetGenerator/VFX/ArcaneTower_VFX.json"
+                   },
+    "styleGuide":  [
+                       "Fantasy forest kingdom",
+                       "Stylized hand-painted environment",
+                       "Kingdom Rush inspired",
+                       "Top-down perspective",
+                       "Slight isometric angle",
+                       "Clean readable silhouettes",
+                       "Vibrant colors",
+                       "Green forest palette",
+                       "Stone and wood materials",
+                       "High readability for gameplay",
+                       "Cartoon realism",
+                       "Mobile game friendly",
+                       "Unity compatible",
+                       "Consistent scale",
+                       "Magical fantasy atmosphere",
+                       "Detailed but optimized",
+                       "Game-ready asset",
+                       "Transparent background when generating towers",
+                       "Separate base and turret whenever possible"
+                   ]
+}

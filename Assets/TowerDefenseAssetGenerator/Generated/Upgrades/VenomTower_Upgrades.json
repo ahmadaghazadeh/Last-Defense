@@ -1,0 +1,38 @@
+﻿{
+    "tower":  "Venom Tower",
+    "upgradeRule":  "Level 1 base, Level 2 +25% power, Level 3 +50% power, Level 4 +100% power",
+    "levels":  [
+                   {
+                       "level":  1,
+                       "powerMultiplier":  1,
+                       "visualChanges":  "wooden alchemist perch with green vial turret",
+                       "projectileChanges":  "lime-green poison dart with bubbling trail",
+                       "effectChanges":  "small toxic splash and green mist",
+                       "abilityImprovement":  "Toxic Cloud gains tier 1 intensity: poisonous area cloud lingering above the path"
+                   },
+                   {
+                       "level":  2,
+                       "powerMultiplier":  1.25,
+                       "visualChanges":  "stone-and-wood dart tower with toxin tank",
+                       "projectileChanges":  "lime-green poison dart with bubbling trail, tier 2 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "small toxic splash and green mist, larger readable impact and tier 2 accent particles",
+                       "abilityImprovement":  "Toxic Cloud gains tier 2 intensity: poisonous area cloud lingering above the path"
+                   },
+                   {
+                       "level":  3,
+                       "powerMultiplier":  1.5,
+                       "visualChanges":  "mossy venom shrine with rotating blowgun array",
+                       "projectileChanges":  "lime-green poison dart with bubbling trail, tier 3 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "small toxic splash and green mist, larger readable impact and tier 3 accent particles",
+                       "abilityImprovement":  "Toxic Cloud gains tier 3 intensity: poisonous area cloud lingering above the path"
+                   },
+                   {
+                       "level":  4,
+                       "powerMultiplier":  2,
+                       "visualChanges":  "legendary jade serpent turret with bubbling cauldron core",
+                       "projectileChanges":  "lime-green poison dart with bubbling trail, tier 4 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "small toxic splash and green mist, larger readable impact and tier 4 accent particles",
+                       "abilityImprovement":  "Toxic Cloud gains tier 4 intensity: poisonous area cloud lingering above the path"
+                   }
+               ]
+}

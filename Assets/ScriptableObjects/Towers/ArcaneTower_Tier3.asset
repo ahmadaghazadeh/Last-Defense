@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27ffa1e42226c954b9c27116ff89db24, type: 3}
+  m_Name: ArcaneTower_Tier3
+  m_EditorClassIdentifier: Assembly-CSharp::LastDefense.TowerDefense.TowerData
+  towerId: ArcaneTower
+  displayName: Arcane Tower
+  role: Magic DPS
+  attackType: Arcane Bolt
+  tier: 3
+  tierName: Elite
+  damage: 36
+  range: 7.5
+  fireRate: 1.1
+  cost: 332
+  upgradeLevels:
+  - {fileID: 11400000, guid: c915b7581b705d3459f2dc9f4677a009, type: 2}
+  - {fileID: 11400000, guid: 5a5e2f5ea357e1a4084b4fc84f48e632, type: 2}
+  - {fileID: 11400000, guid: 1dd4f76a2cf5d7243a60f3431f63c2b8, type: 2}
+  - {fileID: 11400000, guid: fcd1d992850a3b34b9f9b189c0644b4b, type: 2}
+  ability: {fileID: 11400000, guid: 9d6956483bca62c4fa8dd43ab3d2eec8, type: 2}
+  towerPrefab: {fileID: 6296128644158090605, guid: 9b048173737d9bb44be0a804003e964d, type: 3}
+  projectilePrefab: {fileID: 5966017475508112340, guid: e843524b8ff07c34398121152700e7a2, type: 3}
+  baseSprite: {fileID: 21300000, guid: 7cd07f3375fc24f4a8cdf2c50bcdb86a, type: 3}
+  turretSprite: {fileID: 21300000, guid: 455fdc573b8927f41998d2ca3a8879aa, type: 3}

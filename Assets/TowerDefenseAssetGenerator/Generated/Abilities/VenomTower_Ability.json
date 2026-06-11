@@ -1,0 +1,10 @@
+{
+    "towerId": "VenomTower",
+    "abilityName": "Toxic Cloud",
+    "cooldown": 24.0,
+    "radius": 3.3550000190734865,
+    "damage": 24.0,
+    "description": "poisonous area cloud lingering above the path",
+    "effect": "poisonous area cloud lingering above the path",
+    "implementationType": "LastDefense.TowerDefense.Abilities.ToxicCloudAbility, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+}

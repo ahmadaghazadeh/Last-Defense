@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17b38edce1dfeb24081e566fca8abf22, type: 3}
+  m_Name: ThunderTower_Ability
+  m_EditorClassIdentifier: Assembly-CSharp::LastDefense.TowerDefense.AbilityData
+  abilityId: ThunderTower
+  displayName: Storm Chain
+  cooldown: 24
+  radius: 3.5200002
+  damage: 44
+  description: lightning jumps between enemies in bright chain forks
+  vfxPrefab: {fileID: 975697840693839295, guid: 7d256f57227b6494ea26522d3b6769e9, type: 3}
+  implementationType: LastDefense.TowerDefense.Abilities.StormChainAbility, Assembly-CSharp,
+    Version=0.0.0.0, Culture=neutral, PublicKeyToken=null

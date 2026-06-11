@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00261b66aeec55440b56b5468a14a625, type: 3}
+  m_Name: SniperTower_Upgrade_Tier1
+  m_EditorClassIdentifier: Assembly-CSharp::LastDefense.TowerDefense.UpgradeData
+  towerId: SniperTower
+  upgradeLevel: 1
+  upgradeName: Longbow Optics
+  damageIncrease: 0
+  rangeIncrease: 0
+  fireRateIncrease: 0
+  powerMultiplier: 1
+  visualUpgradeReference: {fileID: 11400000, guid: c19e3ac35e7a6eb45a95c62311c6e74a, type: 2}
+  upgradeVfxPrefab: {fileID: 8265994389376826771, guid: 0c49a4d38c37a19468cd9489a01cc78b, type: 3}
+  visualDescription: narrow wooden archer blind with longbow mount

@@ -1,0 +1,104 @@
+{
+    "levelId": "Level01",
+    "waves": [
+        {
+            "waveNumber": 1,
+            "enemyCount": 6,
+            "spawnInterval": 0.9,
+            "enemyHealth": 28,
+            "enemySpeed": 1.2,
+            "enemyType": "normal",
+            "killBounty": 7
+        },
+        {
+            "waveNumber": 2,
+            "enemyCount": 8,
+            "spawnInterval": 0.83,
+            "enemyHealth": 40,
+            "enemySpeed": 1.35,
+            "enemyType": "normal",
+            "killBounty": 10
+        },
+        {
+            "waveNumber": 3,
+            "enemyCount": 10,
+            "spawnInterval": 0.76,
+            "enemyHealth": 52,
+            "enemySpeed": 1.5,
+            "enemyType": "normal",
+            "killBounty": 13
+        },
+        {
+            "waveNumber": 4,
+            "enemyCount": 12,
+            "spawnInterval": 0.69,
+            "enemyHealth": 64,
+            "enemySpeed": 1.65,
+            "enemyType": "normal",
+            "killBounty": 16
+        },
+        {
+            "waveNumber": 5,
+            "enemyCount": 14,
+            "spawnInterval": 0.62,
+            "enemyHealth": 76,
+            "enemySpeed": 1.8,
+            "enemyType": "normal",
+            "killBounty": 19
+        },
+        {
+            "waveNumber": 6,
+            "enemyCount": 16,
+            "spawnInterval": 0.55,
+            "enemyHealth": 88,
+            "enemySpeed": 1.95,
+            "enemyType": "normal",
+            "killBounty": 22
+        },
+        {
+            "waveNumber": 7,
+            "enemyCount": 18,
+            "spawnInterval": 0.48,
+            "enemyHealth": 100,
+            "enemySpeed": 2.1,
+            "enemyType": "normal",
+            "killBounty": 25
+        },
+        {
+            "waveNumber": 8,
+            "enemyCount": 20,
+            "spawnInterval": 0.41,
+            "enemyHealth": 112,
+            "enemySpeed": 2.25,
+            "enemyType": "normal",
+            "killBounty": 28
+        },
+        {
+            "waveNumber": 9,
+            "enemyCount": 22,
+            "spawnInterval": 0.34,
+            "enemyHealth": 124,
+            "enemySpeed": 2.4,
+            "enemyType": "normal",
+            "killBounty": 31
+        },
+        {
+            "waveNumber": 10,
+            "enemyCount": 24,
+            "spawnInterval": 0.27,
+            "enemyHealth": 136,
+            "enemySpeed": 2.55,
+            "enemyType": "normal",
+            "killBounty": 34
+        },
+        {
+            "waveNumber": 11,
+            "enemyCount": 1,
+            "spawnInterval": 0,
+            "enemyHealth": 500,
+            "enemySpeed": 0.8,
+            "enemyType": "boss",
+            "killBounty": 100
+        }
+    ]
+}

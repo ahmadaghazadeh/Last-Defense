@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27ffa1e42226c954b9c27116ff89db24, type: 3}
+  m_Name: InfernoTower_Tier3
+  m_EditorClassIdentifier: Assembly-CSharp::LastDefense.TowerDefense.TowerData
+  towerId: InfernoTower
+  displayName: Inferno Tower
+  role: Damage Over Time
+  attackType: Fire Beam
+  tier: 3
+  tierName: Elite
+  damage: 15
+  range: 6.61
+  fireRate: 3.48
+  cost: 290
+  upgradeLevels:
+  - {fileID: 11400000, guid: df9da9a0b76457c4e95b9b710242fb11, type: 2}
+  - {fileID: 11400000, guid: 7820ba0e4a3e8e7499848c4b590d3adf, type: 2}
+  - {fileID: 11400000, guid: 18b960f46a976b641922271781e8b9c3, type: 2}
+  - {fileID: 11400000, guid: d40457b552efca147bcc27d65f018a56, type: 2}
+  ability: {fileID: 11400000, guid: 41b77cd658ca10446bd517cccd5f44c8, type: 2}
+  towerPrefab: {fileID: 2193500619497143956, guid: 1c9e7aa8c94060d409a2631a0ba70a6c, type: 3}
+  projectilePrefab: {fileID: 1433015445104794322, guid: 2c51fd37698c90746a9c2773ac781009, type: 3}
+  baseSprite: {fileID: 21300000, guid: 6e44abdc070631e4ca9faa6bd06a83cb, type: 3}
+  turretSprite: {fileID: 21300000, guid: 3fb47934690271149b89c4233c5e8cd2, type: 3}

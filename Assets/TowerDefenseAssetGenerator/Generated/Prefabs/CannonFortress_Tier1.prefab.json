@@ -1,0 +1,91 @@
+﻿{
+    "assetType":  "unity_prefab_definition",
+    "prefabName":  "CannonFortress_Tier1",
+    "towerName":  "Cannon Fortress",
+    "tier":  1,
+    "tierName":  "Basic",
+    "sourcePrompt":  "Assets/Generated/TowerDefenseAssetGenerator/Prompts/CannonFortress_Tier1.prompt.txt",
+    "components":  {
+                       "baseObject":  {
+                                          "name":  "CannonFortress_Tier1_Base",
+                                          "type":  "SpriteRenderer",
+                                          "sortingLayer":  "Towers",
+                                          "pivot":  "center_on_build_pad",
+                                          "collider":  "CircleCollider2D",
+                                          "radius":  0.72
+                                      },
+                       "rotatingTurret":  {
+                                              "name":  "CannonFortress_Tier1_Turret",
+                                              "type":  "Transform",
+                                              "rotatesTowardTarget":  true,
+                                              "rotationAxis":  "Z",
+                                              "childOf":  "baseObject"
+                                          },
+                       "attackPoint":  {
+                                           "name":  "AttackPoint",
+                                           "localPosition":  [
+                                                                 0,
+                                                                 0.38,
+                                                                 0
+                                                             ],
+                                           "purpose":  "aim origin"
+                                       },
+                       "projectileSpawnPoint":  {
+                                                    "name":  "ProjectileSpawnPoint",
+                                                    "localPosition":  [
+                                                                          0,
+                                                                          0.58,
+                                                                          0
+                                                                      ],
+                                                    "projectile":  "iron cannonball with orange ember fuse"
+                                                },
+                       "towerStatsComponent":  {
+                                                   "type":  "TowerStatsComponent",
+                                                   "role":  "Area Damage",
+                                                   "attackType":  "Explosive Cannonball",
+                                                   "damage":  36,
+                                                   "range":  5.8,
+                                                   "attackSpeed":  0.55
+                                               },
+                       "upgradeComponent":  {
+                                                "type":  "TowerUpgradeComponent",
+                                                "level":  1,
+                                                "maxLevel":  4,
+                                                "nextUpgrade":  "CannonFortress_Tier2",
+                                                "upgradePath":  "Packed Powder"
+                                            },
+                       "abilityComponent":  {
+                                                "type":  "TowerAbilityComponent",
+                                                "ability":  "Earthshaker Blast",
+                                                "cooldown":  24,
+                                                "effect":  "expanding circular shockwave cracking the road edge"
+                                            }
+                   },
+    "assetSlots":  {
+                       "baseSprite":  "Assets/Art/Towers/CannonFortress/Tier1/base.png",
+                       "turretSprite":  "Assets/Art/Towers/CannonFortress/Tier1/turret.png",
+                       "projectilePrefab":  "Assets/Prefabs/Projectiles/CannonFortress_Projectile.prefab",
+                       "vfxDefinition":  "Assets/Generated/TowerDefenseAssetGenerator/VFX/CannonFortress_VFX.json"
+                   },
+    "styleGuide":  [
+                       "Fantasy forest kingdom",
+                       "Stylized hand-painted environment",
+                       "Kingdom Rush inspired",
+                       "Top-down perspective",
+                       "Slight isometric angle",
+                       "Clean readable silhouettes",
+                       "Vibrant colors",
+                       "Green forest palette",
+                       "Stone and wood materials",
+                       "High readability for gameplay",
+                       "Cartoon realism",
+                       "Mobile game friendly",
+                       "Unity compatible",
+                       "Consistent scale",
+                       "Magical fantasy atmosphere",
+                       "Detailed but optimized",
+                       "Game-ready asset",
+                       "Transparent background when generating towers",
+                       "Separate base and turret whenever possible"
+                   ]
+}

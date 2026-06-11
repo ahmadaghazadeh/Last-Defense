@@ -1,0 +1,38 @@
+﻿{
+    "tower":  "Arcane Tower",
+    "upgradeRule":  "Level 1 base, Level 2 +25% power, Level 3 +50% power, Level 4 +100% power",
+    "levels":  [
+                   {
+                       "level":  1,
+                       "powerMultiplier":  1,
+                       "visualChanges":  "small stone plinth with glowing blue crystal",
+                       "projectileChanges":  "violet-blue arcane bolt with rune trail",
+                       "effectChanges":  "small starburst of blue-violet magic",
+                       "abilityImprovement":  "Arcane Storm gains tier 1 intensity: rotating magic projectiles striking multiple enemies"
+                   },
+                   {
+                       "level":  2,
+                       "powerMultiplier":  1.25,
+                       "visualChanges":  "arcane turret with two rune fins",
+                       "projectileChanges":  "violet-blue arcane bolt with rune trail, tier 2 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "small starburst of blue-violet magic, larger readable impact and tier 2 accent particles",
+                       "abilityImprovement":  "Arcane Storm gains tier 2 intensity: rotating magic projectiles striking multiple enemies"
+                   },
+                   {
+                       "level":  3,
+                       "powerMultiplier":  1.5,
+                       "visualChanges":  "slender mage tower with rotating crystal crown",
+                       "projectileChanges":  "violet-blue arcane bolt with rune trail, tier 3 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "small starburst of blue-violet magic, larger readable impact and tier 3 accent particles",
+                       "abilityImprovement":  "Arcane Storm gains tier 3 intensity: rotating magic projectiles striking multiple enemies"
+                   },
+                   {
+                       "level":  4,
+                       "powerMultiplier":  2,
+                       "visualChanges":  "ornate blue crystal spire with levitating rune ring",
+                       "projectileChanges":  "violet-blue arcane bolt with rune trail, tier 4 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "small starburst of blue-violet magic, larger readable impact and tier 4 accent particles",
+                       "abilityImprovement":  "Arcane Storm gains tier 4 intensity: rotating magic projectiles striking multiple enemies"
+                   }
+               ]
+}

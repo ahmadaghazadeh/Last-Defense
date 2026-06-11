@@ -1,0 +1,30 @@
+﻿{
+    "assetType":  "tower_image_prompt",
+    "tower":  "Cannon Fortress",
+    "tier":  2,
+    "tierName":  "Advanced",
+    "referenceImage":  "F:/Projects/Games/Resourses/Fantasy forest Context.png",
+    "prompt":  "Use the supplied fantasy forest tower defense map as the master visual reference: winding tan dirt roads, circular stone build pads, bright green grass, pine forest borders, cliffs, rivers, waterfalls, wooden bridges, blue magical portal, medieval stone gate, blue banners, soft daylight, premium hand-painted mobile game art. Match its top-down slight-isometric camera, scale, color palette, readable silhouettes, stone/wood material language, and magical kingdom atmosphere. Create the Cannon Fortress, Advanced tier: reinforced stone bunker with bronze cannon. Role: Area Damage. Attack type: Explosive Cannonball. The asset must be top-down, slight isometric, transparent background, game-ready, Unity compatible, clean readable silhouette, separated into base object and rotating turret where possible, matching the uploaded map\u0027s forest kingdom, stone pads, blue banners, wood, stone, and magical lighting. Show increasing power appropriate to Advanced without changing the game\u0027s scale.",
+    "negativePrompt":  "Do not use sci-fi shapes, realistic dark fantasy, muddy colors, low camera angle, side view, photorealism, modern weapons, cluttered silhouette, oversized proportions, detached from the reference map style, or opaque background.",
+    "styleGuide":  [
+                       "Fantasy forest kingdom",
+                       "Stylized hand-painted environment",
+                       "Kingdom Rush inspired",
+                       "Top-down perspective",
+                       "Slight isometric angle",
+                       "Clean readable silhouettes",
+                       "Vibrant colors",
+                       "Green forest palette",
+                       "Stone and wood materials",
+                       "High readability for gameplay",
+                       "Cartoon realism",
+                       "Mobile game friendly",
+                       "Unity compatible",
+                       "Consistent scale",
+                       "Magical fantasy atmosphere",
+                       "Detailed but optimized",
+                       "Game-ready asset",
+                       "Transparent background when generating towers",
+                       "Separate base and turret whenever possible"
+                   ]
+}

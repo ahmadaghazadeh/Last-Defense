@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27ffa1e42226c954b9c27116ff89db24, type: 3}
+  m_Name: SniperTower_Tier1
+  m_EditorClassIdentifier: Assembly-CSharp::LastDefense.TowerDefense.TowerData
+  towerId: SniperTower
+  displayName: Sniper Tower
+  role: Long Range
+  attackType: Precision Shot
+  tier: 1
+  tierName: Basic
+  damage: 72
+  range: 10.5
+  fireRate: 0.38
+  cost: 284
+  upgradeLevels:
+  - {fileID: 11400000, guid: 2247c216aff1f0d49aba6e9e3f1b299b, type: 2}
+  - {fileID: 11400000, guid: 6bf888920d0a0f948bd34a029bbfd9f7, type: 2}
+  - {fileID: 11400000, guid: ffebdcbeaa543ac4db53be1bf5345196, type: 2}
+  - {fileID: 11400000, guid: 373ec60d265f5904eabc5cb0e089eaa0, type: 2}
+  ability: {fileID: 11400000, guid: fa96144fc948fae49a5f0475ce911ab2, type: 2}
+  towerPrefab: {fileID: 7918632480621258697, guid: 9c79c0a5322ce144f90023229375e573, type: 3}
+  projectilePrefab: {fileID: 787709615965771175, guid: f3aaedf8bd45bef44a8a24fb7fd9ab76, type: 3}
+  baseSprite: {fileID: 21300000, guid: daf0df6f5e666a649bf98da9cf8e7f04, type: 3}
+  turretSprite: {fileID: 21300000, guid: c5071cacb48b7b84cbe3f6fe2b1a50fa, type: 3}

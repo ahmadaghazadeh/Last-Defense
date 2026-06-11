@@ -1,0 +1,10 @@
+{
+    "towerId": "InfernoTower",
+    "abilityName": "Meteor Rain",
+    "cooldown": 24.0,
+    "radius": 3.245000123977661,
+    "damage": 20.0,
+    "description": "multiple meteors striking the battlefield with smoky craters",
+    "effect": "multiple meteors striking the battlefield with smoky craters",
+    "implementationType": "LastDefense.TowerDefense.Abilities.MeteorRainAbility, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+}

@@ -1,0 +1,91 @@
+﻿{
+    "assetType":  "unity_prefab_definition",
+    "prefabName":  "SniperTower_Tier4",
+    "towerName":  "Sniper Tower",
+    "tier":  4,
+    "tierName":  "Legendary",
+    "sourcePrompt":  "Assets/Generated/TowerDefenseAssetGenerator/Prompts/SniperTower_Tier4.prompt.txt",
+    "components":  {
+                       "baseObject":  {
+                                          "name":  "SniperTower_Tier4_Base",
+                                          "type":  "SpriteRenderer",
+                                          "sortingLayer":  "Towers",
+                                          "pivot":  "center_on_build_pad",
+                                          "collider":  "CircleCollider2D",
+                                          "radius":  0.72
+                                      },
+                       "rotatingTurret":  {
+                                              "name":  "SniperTower_Tier4_Turret",
+                                              "type":  "Transform",
+                                              "rotatesTowardTarget":  true,
+                                              "rotationAxis":  "Z",
+                                              "childOf":  "baseObject"
+                                          },
+                       "attackPoint":  {
+                                           "name":  "AttackPoint",
+                                           "localPosition":  [
+                                                                 0,
+                                                                 0.38,
+                                                                 0
+                                                             ],
+                                           "purpose":  "aim origin"
+                                       },
+                       "projectileSpawnPoint":  {
+                                                    "name":  "ProjectileSpawnPoint",
+                                                    "localPosition":  [
+                                                                          0,
+                                                                          0.58,
+                                                                          0
+                                                                      ],
+                                                    "projectile":  "thin golden precision tracer"
+                                                },
+                       "towerStatsComponent":  {
+                                                   "type":  "TowerStatsComponent",
+                                                   "role":  "Long Range",
+                                                   "attackType":  "Precision Shot",
+                                                   "damage":  144,
+                                                   "range":  12.39,
+                                                   "attackSpeed":  0.47
+                                               },
+                       "upgradeComponent":  {
+                                                "type":  "TowerUpgradeComponent",
+                                                "level":  4,
+                                                "maxLevel":  4,
+                                                "nextUpgrade":  null,
+                                                "upgradePath":  "Royal Deadeye"
+                                            },
+                       "abilityComponent":  {
+                                                "type":  "TowerAbilityComponent",
+                                                "ability":  "Deadeye Mode",
+                                                "cooldown":  16.5,
+                                                "effect":  "massive critical strike against elite enemies with a focused golden beam"
+                                            }
+                   },
+    "assetSlots":  {
+                       "baseSprite":  "Assets/Art/Towers/SniperTower/Tier4/base.png",
+                       "turretSprite":  "Assets/Art/Towers/SniperTower/Tier4/turret.png",
+                       "projectilePrefab":  "Assets/Prefabs/Projectiles/SniperTower_Projectile.prefab",
+                       "vfxDefinition":  "Assets/Generated/TowerDefenseAssetGenerator/VFX/SniperTower_VFX.json"
+                   },
+    "styleGuide":  [
+                       "Fantasy forest kingdom",
+                       "Stylized hand-painted environment",
+                       "Kingdom Rush inspired",
+                       "Top-down perspective",
+                       "Slight isometric angle",
+                       "Clean readable silhouettes",
+                       "Vibrant colors",
+                       "Green forest palette",
+                       "Stone and wood materials",
+                       "High readability for gameplay",
+                       "Cartoon realism",
+                       "Mobile game friendly",
+                       "Unity compatible",
+                       "Consistent scale",
+                       "Magical fantasy atmosphere",
+                       "Detailed but optimized",
+                       "Game-ready asset",
+                       "Transparent background when generating towers",
+                       "Separate base and turret whenever possible"
+                   ]
+}

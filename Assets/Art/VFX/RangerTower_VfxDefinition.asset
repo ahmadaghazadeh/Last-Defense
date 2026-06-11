@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c191682c07653b94f8a0330c5bd4c09c, type: 3}
+  m_Name: RangerTower_VfxDefinition
+  m_EditorClassIdentifier: Assembly-CSharp::LastDefense.TowerDefense.VfxDefinitionData
+  towerId: RangerTower
+  projectileVfxPrefab: {fileID: 2544323943200551631, guid: 30f7290e491c3aa4e90a5785c35a9500, type: 3}
+  impactVfxPrefab: {fileID: 8766431946006601224, guid: 7205f77117c207148a809655904f952b, type: 3}
+  abilityVfxPrefab: {fileID: 2944972209704984842, guid: 2ad29c36e36439046a51d443c9550926, type: 3}
+  upgradeVfxPrefab: {fileID: 8907731607168031864, guid: 3ff0649316d189744964922e8bfb551f, type: 3}

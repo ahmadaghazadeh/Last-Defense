@@ -1,0 +1,10 @@
+{
+    "towerId": "CannonFortress",
+    "abilityName": "Earthshaker Blast",
+    "cooldown": 24.0,
+    "radius": 3.190000057220459,
+    "damage": 72.0,
+    "description": "expanding circular shockwave cracking the road edge",
+    "effect": "expanding circular shockwave cracking the road edge",
+    "implementationType": "LastDefense.TowerDefense.Abilities.EarthquakeBlastAbility, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+}

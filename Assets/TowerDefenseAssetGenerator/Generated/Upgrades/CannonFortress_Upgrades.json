@@ -1,0 +1,38 @@
+﻿{
+    "tower":  "Cannon Fortress",
+    "upgradeRule":  "Level 1 base, Level 2 +25% power, Level 3 +50% power, Level 4 +100% power",
+    "levels":  [
+                   {
+                       "level":  1,
+                       "powerMultiplier":  1,
+                       "visualChanges":  "low timber cannon nest on stone pad",
+                       "projectileChanges":  "iron cannonball with orange ember fuse",
+                       "effectChanges":  "round dust burst, stone chips, warm explosion flash",
+                       "abilityImprovement":  "Earthshaker Blast gains tier 1 intensity: expanding circular shockwave cracking the road edge"
+                   },
+                   {
+                       "level":  2,
+                       "powerMultiplier":  1.25,
+                       "visualChanges":  "reinforced stone bunker with bronze cannon",
+                       "projectileChanges":  "iron cannonball with orange ember fuse, tier 2 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "round dust burst, stone chips, warm explosion flash, larger readable impact and tier 2 accent particles",
+                       "abilityImprovement":  "Earthshaker Blast gains tier 2 intensity: expanding circular shockwave cracking the road edge"
+                   },
+                   {
+                       "level":  3,
+                       "powerMultiplier":  1.5,
+                       "visualChanges":  "fortified crenellated cannon tower",
+                       "projectileChanges":  "iron cannonball with orange ember fuse, tier 3 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "round dust burst, stone chips, warm explosion flash, larger readable impact and tier 3 accent particles",
+                       "abilityImprovement":  "Earthshaker Blast gains tier 3 intensity: expanding circular shockwave cracking the road edge"
+                   },
+                   {
+                       "level":  4,
+                       "powerMultiplier":  2,
+                       "visualChanges":  "massive blue-banner fortress with rune-banded siege cannon",
+                       "projectileChanges":  "iron cannonball with orange ember fuse, tier 4 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "round dust burst, stone chips, warm explosion flash, larger readable impact and tier 4 accent particles",
+                       "abilityImprovement":  "Earthshaker Blast gains tier 4 intensity: expanding circular shockwave cracking the road edge"
+                   }
+               ]
+}

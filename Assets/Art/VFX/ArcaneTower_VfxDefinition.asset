@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c191682c07653b94f8a0330c5bd4c09c, type: 3}
+  m_Name: ArcaneTower_VfxDefinition
+  m_EditorClassIdentifier: Assembly-CSharp::LastDefense.TowerDefense.VfxDefinitionData
+  towerId: ArcaneTower
+  projectileVfxPrefab: {fileID: 5170159419481253878, guid: 669c04ff27f46ef4eb08d891b8f08f89, type: 3}
+  impactVfxPrefab: {fileID: 6295577134484436480, guid: 6e8246b7a3a6c4c44afd4df6f2f06e11, type: 3}
+  abilityVfxPrefab: {fileID: 3172429167178148582, guid: e2065591c8f260c489388b6376a617d1, type: 3}
+  upgradeVfxPrefab: {fileID: 1588412129145506637, guid: 97cf112c3390b0a4184e9f79b2a7a3d8, type: 3}

@@ -1,0 +1,33 @@
+﻿{
+    "referenceImage":  "F:/Projects/Games/Resourses/Fantasy forest Context.png",
+    "copiedReference":  "Assets/Generated/TowerDefenseAssetGenerator/References/Fantasy forest Context.png",
+    "globalPrompt":  "Use the supplied fantasy forest tower defense map as the master visual reference: winding tan dirt roads, circular stone build pads, bright green grass, pine forest borders, cliffs, rivers, waterfalls, wooden bridges, blue magical portal, medieval stone gate, blue banners, soft daylight, premium hand-painted mobile game art. Match its top-down slight-isometric camera, scale, color palette, readable silhouettes, stone/wood material language, and magical kingdom atmosphere.",
+    "styleGuide":  [
+                       "Fantasy forest kingdom",
+                       "Stylized hand-painted environment",
+                       "Kingdom Rush inspired",
+                       "Top-down perspective",
+                       "Slight isometric angle",
+                       "Clean readable silhouettes",
+                       "Vibrant colors",
+                       "Green forest palette",
+                       "Stone and wood materials",
+                       "High readability for gameplay",
+                       "Cartoon realism",
+                       "Mobile game friendly",
+                       "Unity compatible",
+                       "Consistent scale",
+                       "Magical fantasy atmosphere",
+                       "Detailed but optimized",
+                       "Game-ready asset",
+                       "Transparent background when generating towers",
+                       "Separate base and turret whenever possible"
+                   ],
+    "hardRules":  [
+                      "Every generated tower must match the uploaded map.",
+                      "Use top-down slight-isometric gameplay readability.",
+                      "Use transparent backgrounds for tower images.",
+                      "Separate base and rotating turret whenever possible.",
+                      "Avoid assets that break the fantasy forest kingdom style."
+                  ]
+}

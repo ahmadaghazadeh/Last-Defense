@@ -1,0 +1,38 @@
+﻿{
+    "tower":  "Thunder Tower",
+    "upgradeRule":  "Level 1 base, Level 2 +25% power, Level 3 +50% power, Level 4 +100% power",
+    "levels":  [
+                   {
+                       "level":  1,
+                       "powerMultiplier":  1,
+                       "visualChanges":  "stone pedestal with copper lightning rod",
+                       "projectileChanges":  "blue-white lightning bolt",
+                       "effectChanges":  "electric pop with tiny branching arcs",
+                       "abilityImprovement":  "Storm Chain gains tier 1 intensity: lightning jumps between enemies in bright chain forks"
+                   },
+                   {
+                       "level":  2,
+                       "powerMultiplier":  1.25,
+                       "visualChanges":  "reinforced tower with storm coil turret",
+                       "projectileChanges":  "blue-white lightning bolt, tier 2 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "electric pop with tiny branching arcs, larger readable impact and tier 2 accent particles",
+                       "abilityImprovement":  "Storm Chain gains tier 2 intensity: lightning jumps between enemies in bright chain forks"
+                   },
+                   {
+                       "level":  3,
+                       "powerMultiplier":  1.5,
+                       "visualChanges":  "blue-crystal thunder obelisk with metal fins",
+                       "projectileChanges":  "blue-white lightning bolt, tier 3 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "electric pop with tiny branching arcs, larger readable impact and tier 3 accent particles",
+                       "abilityImprovement":  "Storm Chain gains tier 3 intensity: lightning jumps between enemies in bright chain forks"
+                   },
+                   {
+                       "level":  4,
+                       "powerMultiplier":  2,
+                       "visualChanges":  "legendary storm shrine with levitating charged crown",
+                       "projectileChanges":  "blue-white lightning bolt, tier 4 stronger glow and clearer gameplay trail",
+                       "effectChanges":  "electric pop with tiny branching arcs, larger readable impact and tier 4 accent particles",
+                       "abilityImprovement":  "Storm Chain gains tier 4 intensity: lightning jumps between enemies in bright chain forks"
+                   }
+               ]
+}

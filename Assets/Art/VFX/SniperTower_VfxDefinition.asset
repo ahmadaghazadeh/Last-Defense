@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c191682c07653b94f8a0330c5bd4c09c, type: 3}
+  m_Name: SniperTower_VfxDefinition
+  m_EditorClassIdentifier: Assembly-CSharp::LastDefense.TowerDefense.VfxDefinitionData
+  towerId: SniperTower
+  projectileVfxPrefab: {fileID: 2364260693121436295, guid: 8ce9c0e996bb8724e9d51551f50b3fe5, type: 3}
+  impactVfxPrefab: {fileID: 7981146436383395819, guid: 74eb25ee5f0f4ec4fbb166ed957197c6, type: 3}
+  abilityVfxPrefab: {fileID: 8886364596735860493, guid: 7e4369b6156db88499d8dd49d3663f7f, type: 3}
+  upgradeVfxPrefab: {fileID: 8265994389376826771, guid: 0c49a4d38c37a19468cd9489a01cc78b, type: 3}

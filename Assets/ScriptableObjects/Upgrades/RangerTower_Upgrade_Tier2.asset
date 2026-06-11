@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00261b66aeec55440b56b5468a14a625, type: 3}
+  m_Name: RangerTower_Upgrade_Tier2
+  m_EditorClassIdentifier: Assembly-CSharp::LastDefense.TowerDefense.UpgradeData
+  towerId: RangerTower
+  upgradeLevel: 2
+  upgradeName: Eagle Watch
+  damageIncrease: 4.5
+  rangeIncrease: 0.4499998
+  fireRateIncrease: 0.100000024
+  powerMultiplier: 1.25
+  visualUpgradeReference: {fileID: 11400000, guid: dbbb5d7e510fcb14eb347a7a28de7390, type: 2}
+  upgradeVfxPrefab: {fileID: 8907731607168031864, guid: 3ff0649316d189744964922e8bfb551f, type: 3}
+  visualDescription: reinforced timber ranger post with carved railings

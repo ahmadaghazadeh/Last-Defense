@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27ffa1e42226c954b9c27116ff89db24, type: 3}
+  m_Name: ThunderTower_Tier3
+  m_EditorClassIdentifier: Assembly-CSharp::LastDefense.TowerDefense.TowerData
+  towerId: ThunderTower
+  displayName: Thunder Tower
+  role: Chain Damage
+  attackType: Lightning Bolt
+  tier: 3
+  tierName: Elite
+  damage: 33
+  range: 7.17
+  fireRate: 0.81
+  cost: 326
+  upgradeLevels:
+  - {fileID: 11400000, guid: 63616d9880d527f4aadefe03f7ed82a5, type: 2}
+  - {fileID: 11400000, guid: dd46af253adae4a49a791dbacde5a718, type: 2}
+  - {fileID: 11400000, guid: 679d1ba1b664d284382bf05ca603c80f, type: 2}
+  - {fileID: 11400000, guid: 9cd9481e515bcd449af63800a410232a, type: 2}
+  ability: {fileID: 11400000, guid: 34f893ca8230bf64a92e06c84dcd3352, type: 2}
+  towerPrefab: {fileID: 149873457721559931, guid: fff8bf8734175084f951e7aea5bb203c, type: 3}
+  projectilePrefab: {fileID: 5473839435045569163, guid: bee372a1e85544044b8d17a69356ac67, type: 3}
+  baseSprite: {fileID: 21300000, guid: 6971fed923f32924a9ac379085d662a6, type: 3}
+  turretSprite: {fileID: 21300000, guid: 32b03d49f4b41bc4d8a4b707de744122, type: 3}

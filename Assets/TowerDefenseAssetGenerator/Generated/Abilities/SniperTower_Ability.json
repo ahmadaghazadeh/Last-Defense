@@ -1,0 +1,10 @@
+{
+    "towerId": "SniperTower",
+    "abilityName": "Deadeye Mode",
+    "cooldown": 24.0,
+    "radius": 5.775000095367432,
+    "damage": 144.0,
+    "description": "massive critical strike against elite enemies with a focused golden beam",
+    "effect": "massive critical strike against elite enemies with a focused golden beam",
+    "implementationType": "LastDefense.TowerDefense.Abilities.DeadeyeAbility, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+}
